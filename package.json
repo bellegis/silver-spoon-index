@@ -1,0 +1,7 @@
+{
+  "name": "make-italian-dinner",
+  "version": "1.0.0",
+  "dependencies": {
+    "@pinecone-database/pinecone": "^2.0.0"
+  }
+}
